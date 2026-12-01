@@ -3,7 +3,7 @@
 Contributors: strangerstudios, johnbillion, scompt
 Tags: cron, wp-cron, crontrol, debug, woocommerce
 Tested up to: 7.1
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPL v2 or later
 
 Take control of the cron events on your WordPress website or Paid Memberships Pro site. A fork of WP Crontrol without the third-party plugin promotions.
@@ -260,6 +260,14 @@ The photo was taken by <a href="https://www.flickr.com/photos/michaelpardo/21453
 3. New cron schedules can be added, giving plugin developers more options when scheduling events
 
 ## Changelog ##
+
+### 2.0.1 (PMPro Cron Management) ###
+
+* Ports WP Crontrol 2.0.1: the cron log tables now get created on databases that use MyISAM or Aria ("Specified key was too long"), and a failed table creation is retried right after the update instead of an hour later. Nothing was dropped; this upstream release contains no promotional or third-party service code.
+
+### 2.0.1 (30 November 2026) ###
+
+* Fixes the cron log on hosts whose database tables use MyISAM or Aria, where the log tables couldn't be created ("Specified key was too long"). After you update, the tables are created on their own.
 
 ### 2.0.0 (PMPro Cron Management) ###
 

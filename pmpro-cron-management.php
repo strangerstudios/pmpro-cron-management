@@ -5,7 +5,7 @@
  * Description:  Take control of the cron events on your WordPress website or Paid Memberships Pro site. A fork of WP Crontrol without the third-party plugin promotions.
  * Author:       Paid Memberships Pro
  * Author URI:   https://www.paidmembershipspro.com
- * Version:      2.0.0
+ * Version:      2.0.1
  * Text Domain:  pmpro-cron-management
  * Domain Path:  /languages/
  * Requires at least: 6.6
@@ -75,7 +75,7 @@ add_action( 'admin_notices', __NAMESPACE__ . '\show_retired_pro_notice' );
 add_action( 'network_admin_notices', __NAMESPACE__ . '\show_retired_pro_notice' );
 
 const PLUGIN_FILE = __FILE__;
-const WP_CRONTROL_VERSION = '2.0.0';
+const WP_CRONTROL_VERSION = '2.0.1';
 
 if ( ! file_exists( __DIR__ . '/vendor/autoload.php' ) ) {
 	return;
