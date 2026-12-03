@@ -8,11 +8,11 @@ WP Crontrol is the work of John Blackbourn, Edward Dale, and contributors, and t
 
 ## Who this plugin is for
 
-This plugin is primarily meant for sites running [Paid Memberships Pro](https://www.paidmembershipspro.com). The Paid Memberships Pro team is likely to update it with features, and possibly promos, for their own plugins. You shouldn't use this as a straight replacement for WP Crontrol unless you are also using Paid Memberships Pro.
+PMPro Cron Management works on any WordPress site, with or without [Paid Memberships Pro](https://www.paidmembershipspro.com). It is made and maintained by the Paid Memberships Pro team.
 
 ## Install
 
-Download `pmpro-cron-management.zip` from the [releases page](https://github.com/strangerstudios/pmpro-cron-management/releases) and upload it under Plugins → Add New → Upload Plugin. The plugin folder must be `pmpro-cron-management` (a GitHub "source code" zip unpacks as `pmpro-cron-management-<version>`, which is the wrong folder). The `Update URI` header keeps WordPress.org from offering WP Crontrol updates for this plugin. Updates will come through PMPro Update Manager once the plugin is on the PMPro license server; until then, install new releases the same way.
+PMPro Cron Management is a free Paid Memberships Pro Add On. On a site running Paid Memberships Pro, install it from Memberships → Add Ons; otherwise download the zip from the Paid Memberships Pro website and upload it under Plugins → Add New → Upload Plugin. Updates arrive through Paid Memberships Pro, or through the PMPro Update Manager plugin on a site without Paid Memberships Pro. The plugin folder must be `pmpro-cron-management` (a GitHub "source code" zip unpacks as `pmpro-cron-management-<version>`, which gets no updates).
 
 ## Switching from WP Crontrol
 
@@ -38,7 +38,7 @@ Added: `src/coexist.php`, the guard that keeps the plugin inactive while WP Cron
 
 - The version number tracks the upstream WP Crontrol release the fork is based on: PMPro Cron Management 2.0.0 is WP Crontrol 2.0.0 minus the removals above. Porting a new upstream release sets the version to that release.
 - A fork-only release between upstream releases (a fix in `src/coexist.php`, say) adds a fourth segment: 2.0.0.1, 2.0.0.2. Version comparisons keep working, and the next upstream port resets to the plain upstream number.
-- Releases are manual: tag `v<version>` on `main` and attach a `pmpro-cron-management.zip` built from the tag with a `pmpro-cron-management/` root and without `.git`, `README.md`, and `SECURITY.md`. Adding the plugin to the PMPro license server comes later; GitHub releases are the download until then.
+- Releases are manual: publish a GitHub release on `main` tagged `<version>` with no "v" (the Add On page links its changelog to that tag), then push it to the PMPro license server, which builds the Add On zip from the latest GitHub release.
 - Translations: the text domain is `pmpro-cron-management` and language packs are managed on translate.strangerstudios.com, delivered by PMPro Update Manager. `languages-seed/` holds the POT and the seed PO files for that project. Upstream merges must keep the fork's text domain on every string; the sync policy re-runs the rename after each merge.
 
 ## Branches and upstream tracking

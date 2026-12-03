@@ -412,8 +412,8 @@ function send_failures( array $failures, bool $digest ): bool {
 
 	$lines[] = '--';
 	$lines[] = $digest
-		? __( 'You get this daily summary because cron alerts are turned on in WP Crontrol. Change who gets them, or turn them off:', 'pmpro-cron-management' )
-		: __( 'You get this email because cron alerts are turned on in WP Crontrol. You get at most one email an hour for each event. Change who gets them, or turn them off:', 'pmpro-cron-management' );
+		? __( 'You get this daily summary because cron alerts are turned on in PMPro Cron Management. Change who gets them, or turn them off:', 'pmpro-cron-management' )
+		: __( 'You get this email because cron alerts are turned on in PMPro Cron Management. You get at most one email an hour for each event. Change who gets them, or turn them off:', 'pmpro-cron-management' );
 	$lines[] = admin_url( 'tools.php?page=wp-crontrol-alerts' );
 
 	return send( $subject, implode( "\n", $lines ), false );
@@ -520,8 +520,8 @@ function handle_actions(): void {
 	} else {
 		$sent = send(
 			/* translators: %s: Site name */
-			sprintf( __( '[%s] Test cron alert from WP Crontrol', 'pmpro-cron-management' ), wp_specialchars_decode( (string) get_option( 'blogname' ), ENT_QUOTES ) ),
-			__( 'This is a test email from WP Crontrol. If you can read it, cron alerts from this site will reach you.', 'pmpro-cron-management' ) . "\n\n" . admin_url( 'tools.php?page=wp-crontrol-alerts' ),
+			sprintf( __( '[%s] Test cron alert from PMPro Cron Management', 'pmpro-cron-management' ), wp_specialchars_decode( (string) get_option( 'blogname' ), ENT_QUOTES ) ),
+			__( 'This is a test email from PMPro Cron Management. If you can read it, cron alerts from this site will reach you.', 'pmpro-cron-management' ) . "\n\n" . admin_url( 'tools.php?page=wp-crontrol-alerts' ),
 			true
 		);
 		$message = $sent ? 'test-sent' : 'test-failed';

@@ -2,20 +2,21 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PMPro Cron Management 2.0.1\n"
+"Project-Id-Version: PMPro Cron Management 2.0.1.1\n"
 "Report-Msgid-Bugs-To: https://github.com/strangerstudios/pmpro-cron-management/issues\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-15T22:43:34+00:00\n"
+"POT-Creation-Date: 2026-12-03T22:22:50+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: pmpro-cron-management\n"
 
 #. Plugin Name of the plugin
 #: pmpro-cron-management.php
+#: src/bootstrap.php:1121
 msgid "PMPro Cron Management"
 msgstr ""
 
@@ -53,7 +54,7 @@ msgid "Cron"
 msgstr ""
 
 #: src/abilities.php:80
-msgid "View, run, and pause cron events, and read their logs, with WP Crontrol."
+msgid "View, run, and pause cron events, and read their logs, with PMPro Cron Management."
 msgstr ""
 
 #: src/abilities.php:101
@@ -234,7 +235,7 @@ msgid "Cron event logging isn’t available on this site right now."
 msgstr ""
 
 #: src/abilities.php:980
-msgid "WP Crontrol’s own maintenance events can’t be logged."
+msgid "PMPro Cron Management’s own maintenance events can’t be logged."
 msgstr ""
 
 #: src/ai.php:17
@@ -246,7 +247,7 @@ msgid "Cron AI"
 msgstr ""
 
 #: src/ai.php:30
-msgid "Let an AI assistant check and manage this site’s cron events for you. WP Crontrol makes its features available through the WordPress Abilities API, so a connected assistant can use them with the same permissions as your account."
+msgid "Let an AI assistant check and manage this site’s cron events for you. PMPro Cron Management makes its features available through the WordPress Abilities API, so a connected assistant can use them with the same permissions as your account."
 msgstr ""
 
 #. translators: %s: WordPress version number
@@ -366,11 +367,11 @@ msgid "And %s more."
 msgstr ""
 
 #: src/alerts.php:415
-msgid "You get this daily summary because cron alerts are turned on in WP Crontrol. Change who gets them, or turn them off:"
+msgid "You get this daily summary because cron alerts are turned on in PMPro Cron Management. Change who gets them, or turn them off:"
 msgstr ""
 
 #: src/alerts.php:416
-msgid "You get this email because cron alerts are turned on in WP Crontrol. You get at most one email an hour for each event. Change who gets them, or turn them off:"
+msgid "You get this email because cron alerts are turned on in PMPro Cron Management. You get at most one email an hour for each event. Change who gets them, or turn them off:"
 msgstr ""
 
 #: src/alerts.php:459
@@ -384,11 +385,11 @@ msgstr ""
 #. translators: %s: Site name
 #: src/alerts.php:523
 #, php-format
-msgid "[%s] Test cron alert from WP Crontrol"
+msgid "[%s] Test cron alert from PMPro Cron Management"
 msgstr ""
 
 #: src/alerts.php:524
-msgid "This is a test email from WP Crontrol. If you can read it, cron alerts from this site will reach you."
+msgid "This is a test email from PMPro Cron Management. If you can read it, cron alerts from this site will reach you."
 msgstr ""
 
 #: src/alerts.php:551
@@ -606,10 +607,6 @@ msgstr ""
 #: src/Pro/bootstrap.php:783
 #: src/Pro/bootstrap.php:807
 msgid "Cron Insights"
-msgstr ""
-
-#: src/bootstrap.php:1121
-msgid "WP Crontrol"
 msgstr ""
 
 #: src/bootstrap.php:1241
@@ -1093,7 +1090,7 @@ msgstr ""
 #: src/bootstrap.php:3251
 #: src/bootstrap.php:3357
 #, php-format
-msgid "WP Crontrol: %s"
+msgid "PMPro Cron Management: %s"
 msgstr ""
 
 #: src/coexist.php:39
@@ -1817,11 +1814,11 @@ msgid "This event ran for over 75%% of its recurrence interval of %s. It may ris
 msgstr ""
 
 #: src/retire-pro.php:112
-msgid "WP Crontrol Pro’s features are now included in WP Crontrol, so WP Crontrol Pro has been deactivated. You can delete it. Your logs are kept."
+msgid "WP Crontrol Pro’s features are now included in PMPro Cron Management, so WP Crontrol Pro has been deactivated. You can delete it. Your logs are kept."
 msgstr ""
 
 #: src/retire-pro.php:126
-msgid "WP Crontrol Pro is active across the network, so this site is still using it. Its features are now included in WP Crontrol: network activate WP Crontrol to replace it on every site."
+msgid "WP Crontrol Pro is active across the network, so this site is still using it. Its features are now included in PMPro Cron Management: network activate PMPro Cron Management to replace it on every site."
 msgstr ""
 
 #: src/schedule-list-table.php:75

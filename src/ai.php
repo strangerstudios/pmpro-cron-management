@@ -27,7 +27,7 @@ function admin_ai_page(): void {
 		</style>
 
 		<p class="crontrol-ai-intro">
-			<?php esc_html_e( 'Let an AI assistant check and manage this site’s cron events for you. WP Crontrol makes its features available through the WordPress Abilities API, so a connected assistant can use them with the same permissions as your account.', 'pmpro-cron-management' ); ?>
+			<?php esc_html_e( 'Let an AI assistant check and manage this site’s cron events for you. PMPro Cron Management makes its features available through the WordPress Abilities API, so a connected assistant can use them with the same permissions as your account.', 'pmpro-cron-management' ); ?>
 		</p>
 
 		<?php if ( ! available() ) : ?>
