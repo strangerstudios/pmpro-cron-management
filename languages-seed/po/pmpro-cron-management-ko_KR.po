@@ -11,8 +11,7 @@ msgstr ""
 "X-Generator: GlotPress/4.1.0\n"
 "X-Domain: pmpro-cron-management\n"
 "Language: ko_KR\n"
-"Project-Id-Version: PMPro Cron Management 2.0.0
-"
+"Project-Id-Version: PMPro Cron Management 2.0.0\n"
 
 #: src/bootstrap.php:2549
 msgid "Secondary menu"

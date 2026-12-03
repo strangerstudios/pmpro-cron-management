@@ -11,8 +11,7 @@ msgstr ""
 "X-Generator: GlotPress/4.1.0\n"
 "X-Domain: pmpro-cron-management\n"
 "Language: en_GB\n"
-"Project-Id-Version: PMPro Cron Management 2.0.0
-"
+"Project-Id-Version: PMPro Cron Management 2.0.0\n"
 
 #: src/retire-pro.php:126
 msgid "WP Crontrol Pro is active across the network, so this site is still using it. Its features are now included in WP Crontrol: network activate WP Crontrol to replace it on every site."
