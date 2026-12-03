@@ -4,7 +4,7 @@ Tags: cron, wp-cron, crontrol, debug, woocommerce
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.0.1
+Stable tag: 2.0.1.1
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -262,6 +262,10 @@ The photo was taken by <a href="https://www.flickr.com/photos/michaelpardo/21453
 3. New cron schedules can be added, giving plugin developers more options when scheduling events
 
 == Changelog ==
+
+= 2.0.1.1 (PMPro Cron Management) =
+
+* Fork-only release, no upstream changes. Converts readme.txt to the WordPress readme format so the Paid Memberships Pro Add Ons server can read the installation notes, FAQ, and changelog. Admin screens, emails, and notices now say "Cron Management" or "PMPro Cron Management" where they said "WP Crontrol"; credits and the "fork of WP Crontrol" attribution stay.
 
 = 2.0.1 (PMPro Cron Management) =
 
