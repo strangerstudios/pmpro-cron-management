@@ -982,7 +982,7 @@ function action_handle_posts() {
 				$args = $event->get_args_display();
 
 				if ( ( PHPCronEvent::HOOK_NAME === $event->hook ) || ( URLCronEvent::HOOK_NAME === $event->hook ) ) {
-					$action = 'WP Crontrol';
+					$action = 'PMPro Cron Management';
 				} else {
 					$callbacks = array();
 
@@ -1118,7 +1118,7 @@ function action_top_level_menu(): void {
 	$parent = 'tools.php?page=wp-crontrol';
 
 	add_menu_page(
-		esc_html__( 'WP Crontrol', 'pmpro-cron-management' ),
+		esc_html__( 'PMPro Cron Management', 'pmpro-cron-management' ),
 		esc_html__( 'Cron', 'pmpro-cron-management' ),
 		'manage_options',
 		$parent,
@@ -3248,7 +3248,7 @@ function action_url_cron_event( array $args ): void {
 		trigger_error(
 			sprintf(
 				/* translators: %s: Message text. */
-				__( 'WP Crontrol: %s', 'pmpro-cron-management' ),
+				__( 'PMPro Cron Management: %s', 'pmpro-cron-management' ),
 				$e->getMessage()
 			),
 			E_USER_WARNING
@@ -3354,7 +3354,7 @@ function action_php_cron_event( $args ): void {
 		trigger_error(
 			sprintf(
 				/* translators: %s: Message text. */
-				__( 'WP Crontrol: %s', 'pmpro-cron-management' ),
+				__( 'PMPro Cron Management: %s', 'pmpro-cron-management' ),
 				$e->getMessage()
 			),
 			E_USER_WARNING

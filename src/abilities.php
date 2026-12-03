@@ -77,7 +77,7 @@ function register_category(): void {
 		CATEGORY,
 		array(
 			'label'       => __( 'Cron', 'pmpro-cron-management' ),
-			'description' => __( 'View, run, and pause cron events, and read their logs, with WP Crontrol.', 'pmpro-cron-management' ),
+			'description' => __( 'View, run, and pause cron events, and read their logs, with PMPro Cron Management.', 'pmpro-cron-management' ),
 		)
 	);
 }
@@ -977,7 +977,7 @@ function set_hook_logging( $input ) {
 	}
 
 	if ( in_array( $hook, \Crontrol\Pro\INTERNAL_HOOKS, true ) || ! Log::is_loggable_hook( $hook ) ) {
-		return new WP_Error( 'crontrol_hook_not_loggable', __( 'WP Crontrol’s own maintenance events can’t be logged.', 'pmpro-cron-management' ), array( 'status' => 400 ) );
+		return new WP_Error( 'crontrol_hook_not_loggable', __( 'PMPro Cron Management’s own maintenance events can’t be logged.', 'pmpro-cron-management' ), array( 'status' => 400 ) );
 	}
 
 	// Logging can be turned on only for hooks that have scheduled cron events. Turning it off always works.

@@ -745,7 +745,7 @@ class Table extends \WP_List_Table {
 		$hook_callbacks = $event->get_callbacks();
 
 		if ( $event instanceof CrontrolEvent ) {
-			return 'WP Crontrol';
+			return 'PMPro Cron Management';
 		} elseif ( ! empty( $hook_callbacks ) ) {
 			if ( count( $hook_callbacks ) === 1 ) {
 				return \Crontrol\output_callback( $hook_callbacks[0] );
