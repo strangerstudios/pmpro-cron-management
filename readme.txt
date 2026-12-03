@@ -90,7 +90,7 @@ WP Crontrol was built by John Blackbourn, who also maintains these plugins for d
 
 WP Crontrol is private by default and always will be. It does not send data to any third party, nor does it include any third party resources. [WP Crontrol's full privacy statement can be found here](https://wp-crontrol.com/privacy/).
 
-Cron alerts are sent by your site's own email setup, only to the addresses you choose. When you install or activate one of our other plugins from a WP Crontrol screen, WP Crontrol notes which one in your site's database, so you can see what came from WP Crontrol. That note stays on your site and is never sent anywhere.
+Cron alerts are sent by your site's own email setup, only to the addresses you choose.
 
 = Accessibility Statement =
 
