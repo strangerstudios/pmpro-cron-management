@@ -16,7 +16,7 @@ PMPro Cron Management is a fork of [WP Crontrol](https://wordpress.org/plugins/w
 
 = Who this plugin is for =
 
-This plugin is primarily meant for sites running [Paid Memberships Pro](https://www.paidmembershipspro.com). The Paid Memberships Pro team is likely to update it with features, and possibly promos, for their own plugins. You shouldn't use this as a straight replacement for WP Crontrol unless you are also using Paid Memberships Pro.
+PMPro Cron Management works on any WordPress site, with or without [Paid Memberships Pro](https://www.paidmembershipspro.com). It is made and maintained by the Paid Memberships Pro team.
 
 = Switching from WP Crontrol =
 
@@ -29,7 +29,7 @@ PMPro Cron Management and WP Crontrol use the same options and database tables, 
 
 Switching back works the same way in reverse: deactivate PMPro Cron Management, then activate WP Crontrol. The same deletion caveat applies to PMPro Cron Management's uninstall.
 
-Updates are not delivered through WordPress.org. New releases are published at [github.com/strangerstudios/pmpro-cron-management](https://github.com/strangerstudios/pmpro-cron-management/releases).
+PMPro Cron Management is a free Paid Memberships Pro Add On. Updates arrive through Paid Memberships Pro, or through the PMPro Update Manager plugin on a site without Paid Memberships Pro.
 
 Take control of the cron events on your WordPress website or WooCommerce store with WP Crontrol. From the admin screens you can:
 
@@ -102,10 +102,9 @@ Crontrol® is a registered trademark of Clever Things For The Web Limited.
 
 == Installation ==
 
-1. Download the latest `pmpro-cron-management.zip` from the [releases page](https://github.com/strangerstudios/pmpro-cron-management/releases).
-2. In the WordPress admin, go to Plugins → Add New → Upload Plugin, choose the zip, and install it.
-3. If WP Crontrol is active on the site, follow "Switching from WP Crontrol" above before activating.
-4. Activate PMPro Cron Management. The Cron menu appears in the admin sidebar.
+1. On a site running Paid Memberships Pro, install it from Memberships → Add Ons. Otherwise, download the zip from the Paid Memberships Pro website and upload it under Plugins → Add New → Upload Plugin.
+2. If WP Crontrol is active on the site, follow "Switching from WP Crontrol" above before activating.
+3. Activate PMPro Cron Management. The Cron menu appears in the admin sidebar.
 
 == Frequently Asked Questions ==
 
@@ -265,7 +264,7 @@ The photo was taken by <a href="https://www.flickr.com/photos/michaelpardo/21453
 
 = 2.0.1.1 (PMPro Cron Management) =
 
-* Fork-only release, no upstream changes. Converts readme.txt to the WordPress readme format so the Paid Memberships Pro Add Ons server can read the installation notes, FAQ, and changelog. Admin screens, emails, and notices now say "Cron Management" or "PMPro Cron Management" where they said "WP Crontrol"; credits and the "fork of WP Crontrol" attribution stay.
+* Fork-only release, no upstream changes. Converts readme.txt to the WordPress readme format so the Paid Memberships Pro Add Ons server can read the installation notes, FAQ, and changelog, and updates the install and update notes for the free Add On. Admin screens, emails, and notices now say "Cron Management" or "PMPro Cron Management" where they said "WP Crontrol"; credits and the "fork of WP Crontrol" attribution stay.
 
 = 2.0.1 (PMPro Cron Management) =
 
