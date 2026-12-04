@@ -1,3 +1,5 @@
+![](pmpro-cron-management-banner.png)
+
 # PMPro Cron Management
 
 A fork of [WP Crontrol](https://wordpress.org/plugins/wp-crontrol/) maintained by the Paid Memberships Pro team, without the in-admin promotions and one-click installers for other plugins that arrived in WP Crontrol 2.0.0.
