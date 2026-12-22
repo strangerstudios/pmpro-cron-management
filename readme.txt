@@ -4,7 +4,7 @@ Tags: cron, wp-cron, crontrol, debug, woocommerce
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.0.1.1
+Stable tag: 2.0.2
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -261,6 +261,15 @@ The photo was taken by <a href="https://www.flickr.com/photos/michaelpardo/21453
 3. New cron schedules can be added, giving plugin developers more options when scheduling events
 
 == Changelog ==
+
+= 2.0.2 (PMPro Cron Management) =
+
+* Ports WP Crontrol 2.0.2: fixes a fatal error on admin screens that open an iframe early, such as Event Tickets' dialog for moving attendees. Drops the upstream change that records WP Crontrol as the install source in WP Mail SMTP, because the fork has no plugin installers.
+
+= 2.0.2 (21 December 2026) =
+
+* Fixes a fatal error on admin screens that open an iframe early, such as Event Tickets' dialog for moving attendees.
+* When you install WP Mail SMTP from WP Crontrol, WP Mail SMTP now records WP Crontrol as where it came from.
 
 = 2.0.1.1 (PMPro Cron Management) =
 
